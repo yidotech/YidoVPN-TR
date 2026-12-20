@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YidoVPN TR</string>
+    <string name="brand_name">YidoTech</string>
+    <string name="tagline">Pulsuz · Reklamsız · Sürətli</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Bağlantı</string>
+    <string name="nav_themes">Mövzular</string>
+    <string name="nav_icons">Nişanlar</string>
+    <string name="nav_logs">Qeydlər</string>
+    <string name="nav_settings">Parametrlər</string>
+
+    <!-- Status -->
+    <string name="status_disconnected">Qoşulu Deyil</string>
+    <string name="status_connecting">Qoşulur…</string>
+    <string name="status_connected">Qoruma Aktivdir</string>
+    <string name="status_disconnecting">Kəsilir…</string>
+    <string name="status_error">Bağlantı Xətası</string>
+
+    <!-- Actions -->
+    <string name="action_connect">Qoşul</string>
+    <string name="action_disconnect">Bağlantını Kəs</string>
+    <string name="action_stop">Dayandır</string>
+    <string name="action_clear">Təmizlə</string>
+    <string name="action_copy">Köçür</string>
+    <string name="action_add">Əlavə et</string>
+    <string name="action_remove">Sil</string>
+    <string name="action_apply">Tətbiq et</string>
+    <string name="action_back">Geri</string>
+    <string name="action_save">Saxla</string>
+    <string name="action_open_about">Haqqında</string>
+
+    <!-- Home screen -->
+    <string name="home_subtitle_disconnected">Təhlükəsiz tuneli başlatmaq üçün toxunun</string>
+    <string name="home_subtitle_connected">TUN interfeysi və DNS qoruması aktivdir</string>
+    <string name="home_metric_uptime">Müddət</string>
+    <string name="home_metric_dns">DNS</string>
+    <string name="home_metric_blocked">Bloklanan Sahə</string>
+    <string name="home_quick_adblock">Reklam və İzləyici Bloklayıcı</string>
+    <string name="home_quick_adblock_desc">Tanınmış reklam və izləmə domenlərini yerli siyahıda saxlayır</string>
+    <string name="home_quick_dns">Aktiv DNS Təminatçısı</string>
+    <string name="home_engine_notice">Shroudly yerli native mühərriki xarici inteqrasiya tələb edir</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">YidoVPN TR Bağlantı Vəziyyəti</string>
+    <string name="notif_channel_desc">Aktiv VPN bağlantısı bildirişləri</string>
+    <string name="notif_title_connected">YidoVPN TR qoşulub</string>
+    <string name="notif_text_connected">DNS: %1$s · Müddət: %2$s</string>
+    <string name="notif_title_connecting">YidoVPN TR qoşulur…</string>
+    <string name="notif_text_connecting">TUN interfeysi hazırlanır</string>
+
+    <!-- Themes -->
+    <string name="themes_title">10 Pulsuz Mövzu</string>
+    <string name="themes_subtitle">Bütün mövzular tamamilə pulsuzdur; abunə və ya reklam yoxdur.</string>
+    <string name="theme_active">Aktiv</string>
+
+    <!-- Icons -->
+    <string name="icons_title">100 Tətbiq Nişanı</string>
+    <string name="icons_subtitle">Əsas ekranda görünəcək YidoVPN TR nişanını seçin. Bəzi başladıcılarda yenilənmə bir neçə saniyə çəkə bilər.</string>
+    <string name="icons_search_hint">Nişan axtar (məs. Neon, Qalxan, 042)…</string>
+    <string name="icons_changed_toast">Nişan yeniləndi: #%1$03d %2$s</string>
+
+    <!-- Logs -->
+    <string name="logs_title">Bağlantı Qeydləri</string>
+    <string name="logs_empty">Hələ qeyd yoxdur.</string>
+    <string name="logs_copied">Qeydlər buferə köçürüldü.</string>
+    <string name="log_filter_all">Hamısı</string>
+    <string name="log_filter_info">Məlumat</string>
+    <string name="log_filter_warn">Xəbərdarlıq</string>
+    <string name="log_filter_error">Xəta</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Parametrlər</string>
+    <string name="settings_section_language">Dil</string>
+    <string name="lang_auto">Sistem (Avtomatik · Susmaya görə Türk dili)</string>
+    <string name="lang_tr">Türkçe</string>
+    <string name="lang_az">Azərbaycanca</string>
+    <string name="settings_section_dns">DNS Konfiqurasiyası</string>
+    <string name="dns_custom_hint">Xüsusi DNS IP (məs. 1.1.1.1)</string>
+    <string name="dns_invalid_error">Düzgün IPv4 ünvanı daxil edin.</string>
+    <string name="settings_section_blocking">Reklam və Domen Bloklanması</string>
+    <string name="blocking_enable_ads">Reklam domenlərini blokla</string>
+    <string name="blocking_enable_trackers">İzləyici domenlərini blokla</string>
+    <string name="blocking_custom_hint">Bloklanacaq domen (məs. ads.numune.com)</string>
+    <string name="blocking_custom_empty">Xüsusi bloklama siyahısı boşdur.</string>
+    <string name="settings_section_general">Ümumi</string>
+    <string name="settings_free_badge">%%100 Pulsuz · Reklamsız · Abunəsiz</string>
+
+    <!-- About -->
+    <string name="about_title">Haqqında</string>
+    <string name="about_version">Versiya %1$s (%2$s)</string>
+    <string name="about_brand_desc">YidoTech tərəfindən hazırlanmış pulsuz və açıq mənbə yönümlü Android VPN və DNS interfeysi.</string>
+    <string name="about_shroudly_title">Mənbə Layihəyə İstinad (Shroudly)</string>
+    <string name="about_shroudly_body">Bu layihə MIT lisenziyalı Shroudly açıq mənbə işinə (https://github.com/umutxyp/Shroudly — Copyright © 2026 CODESHARE TECHNOLOGY LTD) əsaslanır. MIT lisenziyası və müəllif hüququ bildirişləri qorunub.</string>
+    <string name="about_limitations_title">Sınaq və Mühərrik Qeydi</string>
+    <string name="about_limitations_body">Shroudly native core/ mühərriki və hev-socks5-tunnel .so kitabxanaları bu arxivə daxil edilməyib. Həqiqi DPI-bypass tuneli üçün yerli mühitdə Shroudly deposundan ikili faylları əlavə edib ShroudlyEngineBridge.kt sinfinə qoşmalısınız.</string>
+
+    <!-- Errors -->
+    <string name="error_vpn_permission_denied">VPN icazəsi verilmədi. Bağlantı başladıla bilmədi.</string>
+    <string name="error_vpn_establish_failed">TUN interfeysi yaradıla bilmədi: %1$s</string>
+    <string name="error_icon_switch_failed">Tətbiq nişanı dəyişdirilə bilmədi: %1$s</string>
+    <string name="error_domain_invalid">Yanlış domen formatı.</string>
+    <string name="error_service_start_failed">VPN xidməti başladıla bilmədi: %1$s</string>
+</resources>

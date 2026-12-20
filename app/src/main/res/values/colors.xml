@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="yido_purple">#9D4EDD</color>
+    <color name="yido_purple_deep">#5A189A</color>
+    <color name="yido_neon_green">#39FF14</color>
+    <color name="yido_black">#09090D</color>
+    <color name="yido_surface">#14131D</color>
+    <color name="yido_white">#FFFFFF</color>
+</resources>

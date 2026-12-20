@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.YidoVpnTr" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/yido_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/yido_black</item>
+        <item name="colorPrimary">@color/yido_purple</item>
+        <item name="colorAccent">@color/yido_neon_green</item>
+    </style>
+</resources>
