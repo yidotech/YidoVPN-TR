@@ -10,7 +10,7 @@ enum class VpnStatus {
 
 data class VpnRuntimeState(
     val status: VpnStatus = VpnStatus.DISCONNECTED,
-    val activeDns: String = "1.1.1.1",
+    val activeDns: String = "94.140.14.14",
     val uptimeSeconds: Long = 0L,
     val blockedCount: Int = 0,
     val lastError: String? = null,

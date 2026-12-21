@@ -49,7 +49,7 @@ object AppPreferences {
         prefs(context).edit().putString(KEY_LANGUAGE_MODE, mode).apply()
     }
 
-    fun getDnsPresetId(context: Context): String = prefs(context).getString(KEY_DNS_PRESET, "cloudflare") ?: "cloudflare"
+    fun getDnsPresetId(context: Context): String = prefs(context).getString(KEY_DNS_PRESET, "adguard") ?: "adguard"
     fun setDnsPresetId(context: Context, presetId: String) {
         prefs(context).edit().putString(KEY_DNS_PRESET, presetId).apply()
     }
@@ -63,9 +63,9 @@ object AppPreferences {
         val presetId = getDnsPresetId(context)
         if (presetId == "custom") {
             val custom = getCustomDns(context)
-            return if (isValidIpv4(custom)) custom else "1.1.1.1"
+            return if (isValidIpv4(custom)) custom else "94.140.14.14"
         }
-        return dnsPresets.firstOrNull { it.id == presetId }?.primaryIp ?: "1.1.1.1"
+        return dnsPresets.firstOrNull { it.id == presetId }?.primaryIp ?: "94.140.14.14"
     }
 
     fun isBlockAdsEnabled(context: Context): Boolean = prefs(context).getBoolean(KEY_BLOCK_ADS, true)

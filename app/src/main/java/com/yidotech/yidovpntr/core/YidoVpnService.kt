@@ -100,6 +100,12 @@ class YidoVpnService : VpnService() {
                 nativeLibraryDir = applicationInfo.nativeLibraryDir
             )
 
+            if (!nativeAttached) {
+                throw IllegalStateException(
+                    "VPN motoru entegre edilmemiş veya başlatılamadı."
+                )
+            }
+
             _runtimeState.value = _runtimeState.value.copy(
                 status = VpnStatus.CONNECTED,
                 nativeEngineAttached = nativeAttached,

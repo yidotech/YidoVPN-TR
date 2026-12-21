@@ -36,8 +36,10 @@ object ShroudlyEngineBridge {
 
         // TODO(Shroudly-Native): Yerel depodan kopyalanan libshroudly_core.so ve
         // libhev-socks5-tunnel.so JNI giriş noktalarını burada çağırın.
-        ConnectionLogger.info("Shroudly native libraries detected in $nativeLibraryDir")
-        return true
+        ConnectionLogger.error(
+            "Native kütüphaneler bulunsa bile motor başlatma entegrasyonu eksik."
+        )
+        return false
     }
 
     fun stopEngine() {
