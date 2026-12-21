@@ -14,6 +14,7 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0.0"
+
         resourceConfigurations += listOf("tr", "az")
     }
 
@@ -41,9 +42,11 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = false
+
             if (!releaseStorePath.isNullOrBlank()) {
                 signingConfig = signingConfigs.getByName("release")
             }
+
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
@@ -88,32 +91,4 @@ dependencies {
 
     debugImplementation(libs.androidx.ui.tooling)
 }
-xleaaa
-ceee
-ee
-
-e
-e
-e
-e
-e
-w
-w
-clear
-a
-a
-a
-a
-a
-
-
-
-
-
-
-
-
-
-cd ~/YidoVPN-Gemini/YidoVPN-TR
-
-cat > app/build.gradle.kts <<'EOF'
+EOS
