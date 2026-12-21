@@ -22,13 +22,12 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Android SDK kur
-        uses: android-actions/setup-android@v3
-
-      - name: SDK bileşenlerini kur
+      - name: Android SDK bileşenlerini kur
         run: |
-          yes | sdkmanager --licenses
-          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+          SDKMANAGER=$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager | sort -V | tail -n 1)
+          test -n "$SDKMANAGER"
+          yes | "$SDKMANAGER" --licenses
+          "$SDKMANAGER" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 
       - name: Gradle kur
         uses: gradle/actions/setup-gradle@v4
@@ -38,7 +37,7 @@ jobs:
       - name: APK oluştur
         run: gradle --no-daemon assembleDebug
 
-      - name: APK dosyasını kaydet
+      - name: APK kaydet
         uses: actions/upload-artifact@v4
         with:
           name: YidoVPN-TR-APK
